@@ -1,7 +1,9 @@
 <?php
 namespace App\Notifications;
 
-class $className implements \Clicalmani\Database\Notifications\NotificationInterface
+use Clicalmani\Notification\NotificationInterface;
+
+class $className implements NotificationInterface
 {
     public function via() : array
     {
